@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jonathan Ragusa | Supply Chain &amp; Procurement</title>
+<meta name="description" content="Jonathan Ragusa is a supply chain and procurement professional in the Austin, Texas area, with experience in material planning, NPI procurement, and international logistics.">
+<meta name="theme-color" content="#0C1422">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jonathan Ragusa | Supply Chain &amp; Procurement">
+<meta property="og:description" content="Jonathan Ragusa is a supply chain and procurement professional in the Austin, Texas area, with experience in material planning, NPI procurement, and international logistics.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jonathan Ragusa | Supply Chain &amp; Procurement">
+<meta name="twitter:description" content="Jonathan Ragusa is a supply chain and procurement professional in the Austin, Texas area, with experience in material planning, NPI procurement, and international logistics.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 36 36%27%3E%3Crect width=%2736%27 height=%2736%27 rx=%278%27 fill=%27%23F5A524%27/%3E%3Ctext x=%2718%27 y=%2724%27 text-anchor=%27middle%27 font-family=%27Arial%27 font-size=%2715%27 font-weight=%27900%27 fill=%27%231A1208%27%3EJR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&amp;display=swap">
+<style>
+html,body{margin:0;padding:0;background:#0C1422;}
+html{scroll-padding-top:12px;}
+[hidden]{display:none !important;}
+.jr { --bg:#0C1422; --panel:#121C2E; --line:#2A3A52; --ink:#F7F4EE; --muted:#C5CEDB; --amber:#F5A524; --orange:#FF7A1A; --steel:#9BB0C7;
+  background:var(--bg); color:var(--ink); font-family:Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; min-height:100vh; line-height:1.6; overflow:hidden; overflow-wrap:anywhere; color-scheme:dark; }
+.jr * { box-sizing:border-box; }
+.jr button { font:inherit; cursor:pointer; color:inherit; }
+.jr button:focus-visible, .jr a:focus-visible { outline:3px solid var(--amber); outline-offset:4px; }
+.jr p,.jr h1,.jr h2,.jr h3 { margin:0; }
+.wrap { width:100%; max-width:1160px; margin:0 auto; padding:0 32px; position:relative; z-index:1; }
+.sr { position:absolute; width:1px; height:1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.hero-shell { position:relative; overflow:hidden; background:linear-gradient(160deg,#0A1220 0%,#101A2C 55%,#162033 100%); border-bottom:1px solid #2C3C54; }
+.network { position:absolute; inset:0; width:100%; height:100%; opacity:.55; pointer-events:none; }
+.lane { fill:none; stroke:#8EA4BE; stroke-width:1.4; stroke-dasharray:5 7; opacity:.55; }
+.node-ring { fill:none; stroke:#F5A524; stroke-width:1.4; opacity:.8; }
+.node { fill:#F5A524; }
+.ship { fill:#FFD08A; }
+nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px; padding:22px 0; border-bottom:1px solid rgba(255,255,255,.12); }
+.brand { display:inline-flex; align-items:center; gap:10px; background:none; border:0; padding:0; font-weight:800; font-size:17px; letter-spacing:-.02em; color:#FFFFFF; }
+.monogram { display:inline-grid; place-items:center; width:36px; height:36px; border-radius:8px; background:var(--amber); color:#1A1208; font-size:14px; font-weight:900; }
+.links { display:flex; flex-wrap:wrap; gap:4px 20px; }
+.jr .link { background:none; border:0; padding:5px 0; color:#E4EAF3; font-size:14px; }
+.jr .link:hover { color:var(--amber); }
+.hero { display:grid; grid-template-columns:minmax(0,1.55fr) minmax(0,.9fr); gap:44px; align-items:center; padding:64px 0 70px; }
+.eyebrow { display:flex; align-items:center; flex-wrap:wrap; gap:10px; color:var(--muted); font-size:12px; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+.dot { display:inline-block; flex:none; width:8px; height:8px; border-radius:50%; background:var(--amber); }
+.jr h1 { font-size:clamp(52px,8vw,100px); line-height:.96; letter-spacing:-.05em; font-weight:850; margin:22px 0 18px; color:#FFFFFF; -webkit-text-fill-color:#FFFFFF; background:none; }
+.jr h1 span { display:block; color:#FFFFFF; -webkit-text-fill-color:#FFFFFF; background:none; }
+.jr h1 .name-accent { display:inline-block; padding-bottom:.18em; border-bottom:6px solid var(--amber); }
+.jr .role { font-size:clamp(22px,2.5vw,30px); line-height:1.25; letter-spacing:-.02em; font-weight:750; margin:18px 0 12px; color:#FFFFFF; }
+.rotator { display:flex; flex-wrap:wrap; align-items:baseline; gap:0 8px; font-size:18px; font-weight:600; margin-bottom:16px; color:#E7EDF6; }
+.rotating { display:inline-block; color:var(--amber); animation:wordIn .45s ease both; }
+.lead { font-size:17px; color:#D5DDEA; max-width:610px; }
+.actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+.jr .btn { display:inline-flex; justify-content:center; align-items:center; gap:12px; max-width:100%; border-radius:10px; padding:14px 22px; text-decoration:none; font-size:15px; font-weight:750; border:1px solid transparent; transition:transform .2s ease,box-shadow .2s ease,background .2s ease; }
+.jr .primary { background:var(--amber); color:#1A1208; }
+.jr .secondary { background:rgba(255,255,255,.04); border-color:rgba(255,255,255,.32); color:#FFFFFF; }
+.jr .btn:hover { transform:translateY(-3px); }
+.jr .primary:hover { background:#FFB84A; box-shadow:0 10px 28px rgba(245,165,36,.28); }
+.jr .secondary:hover { background:rgba(255,255,255,.1); border-color:var(--amber); }
+.hero-panel { border:1px solid #3A4C66; background:rgba(12,20,34,.86); border-radius:16px; padding:22px 24px 18px; box-shadow:0 24px 60px rgba(0,0,0,.28); }
+.label-top { display:flex; justify-content:space-between; gap:12px; align-items:center; padding-bottom:12px; border-bottom:1px dashed #4A5D78; margin-bottom:14px; }
+.label-code { font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--amber); font-weight:800; }
+.hero-count { font-size:clamp(68px,7vw,96px); line-height:1; letter-spacing:-.06em; font-weight:850; color:var(--amber); margin:8px 0 4px; }
+.hero-panel .path { margin-top:18px; padding-top:14px; border-top:1px dashed #4A5D78; }
+.jr .path-item { display:flex; width:100%; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:4px 10px; text-align:left; padding:10px 0; background:none; border:0; }
+.path-name { display:inline-flex; align-items:center; gap:10px; font-weight:700; color:#FFFFFF; }
+.jr .path-item:hover .path-name { color:var(--amber); }
+.small { font-size:13px; color:var(--muted); }
+.marquee { border-bottom:1px solid #2C3C54; background:#152033; }
+.strip { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px 24px; padding:14px 32px; font-weight:750; text-transform:uppercase; letter-spacing:.06em; font-size:13px; color:#F3E6D2; }
+.strip span { display:inline-flex; align-items:center; gap:8px; }
+.strip .mark { width:7px; height:7px; background:var(--amber); border-radius:1px; }
+.section { padding:72px 0; border-bottom:1px solid var(--line); scroll-margin-top:12px; }
+.heading { margin-bottom:32px; }
+.heading .eyebrow { margin-bottom:10px; }
+.icon-wrap { display:inline-grid; place-items:center; width:36px; height:36px; border-radius:8px; border:1px solid #3C4E68; color:var(--amber); background:#152033; }
+.icon { display:block; }
+.jr h2 { font-size:clamp(32px,4.6vw,52px); line-height:1.08; letter-spacing:-.04em; font-weight:800; color:#FFFFFF; }
+.jr h3 { font-size:22px; line-height:1.25; letter-spacing:-.02em; font-weight:750; color:#FFFFFF; }
+.muted { color:var(--muted); }
+.stats { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:16px; }
+.card { position:relative; min-width:0; background:linear-gradient(180deg,#162235,#111A2B); border:1px solid var(--line); border-radius:14px; padding:24px; transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease; }
+.stat { grid-column:span 2; overflow:hidden; }
+.stat:before { content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:var(--amber); }
+.stat.main { grid-column:span 4; background:linear-gradient(135deg,#1A283C,#132033); }
+.stat.side { grid-column:span 2; }
+.kpi-head { display:flex; justify-content:space-between; gap:10px; align-items:center; margin-bottom:18px; padding-bottom:10px; border-bottom:1px dashed #3C4E68; }
+.kpi-tag { font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--amber); font-weight:800; }
+.value { font-size:clamp(56px,6.5vw,88px); line-height:1; letter-spacing:-.06em; font-weight:850; color:var(--amber); font-variant-numeric:tabular-nums; }
+.stat.main .value { font-size:clamp(52px,7vw,92px); }
+.from { color:#E7D3B0; }
+.unit { font-size:16px; font-weight:750; margin:10px 0 12px; color:#FFFFFF; }
+.stat p.body { color:var(--muted); font-size:15px; }
+.honors { background:linear-gradient(160deg,#1C2A40,#142033); }
+.jr .honor-word { font-size:clamp(32px,3.6vw,44px); line-height:1.05; letter-spacing:-.04em; font-weight:850; margin:8px 0 14px; color:#FFFFFF; }
+.count { font-variant-numeric:tabular-nums; }
+.bars { margin-top:22px; display:grid; gap:10px; }
+.bar-row { display:grid; grid-template-columns:48px minmax(0,1fr) 32px; gap:10px; align-items:center; font-size:13px; font-weight:700; }
+.track { height:8px; border-radius:99px; background:#24344C; overflow:hidden; }
+.bar { height:100%; border-radius:99px; background:var(--amber); transform-origin:left center; }
+.bar.dim { background:#6E8198; }
+.recovery { margin-top:16px; display:flex; flex-wrap:wrap; align-items:center; gap:16px 28px; padding:20px 24px; }
+.recovery-value { font-size:28px; line-height:1.1; font-weight:800; letter-spacing:-.03em; color:var(--amber); }
+.recovery-copy { flex:1 1 400px; }
+.about { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(0,1fr); gap:36px; }
+.about-copy { display:flex; flex-direction:column; gap:16px; font-size:17px; color:var(--muted); }
+.about-copy p:first-child { font-size:clamp(21px,2.3vw,26px); line-height:1.4; letter-spacing:-.02em; color:#FFFFFF; font-weight:600; }
+.facts { padding:6px 24px; align-self:start; border-top:4px solid var(--amber); }
+.fact { padding:16px 0; border-bottom:1px solid var(--line); }
+.fact:last-child { border-bottom:0; }
+.fact div:last-child { font-weight:650; color:#FFFFFF; }
+.section-top { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:0 20px; }
+.controls { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:28px; }
+.jr .filter { border:1px solid var(--line); background:#121C2E; color:var(--muted); border-radius:999px; padding:8px 15px; font-size:14px; font-weight:600; }
+.jr .filter:hover { border-color:var(--amber); color:#FFFFFF; }
+.jr .filter[aria-pressed="true"] { background:var(--amber); color:#1A1208; border-color:var(--amber); }
+.route-legend { display:flex; flex-wrap:wrap; gap:8px 18px; margin:0 0 26px; color:var(--muted); font-size:14px; }
+.route-legend span { display:inline-flex; align-items:center; gap:8px; }
+.timeline { list-style:none; padding:0 0 0 58px; margin:0; position:relative; }
+.timeline:before { content:""; position:absolute; left:16px; top:18px; bottom:28px; width:3px; background:repeating-linear-gradient(to bottom, var(--amber) 0 10px, transparent 10px 18px); }
+.entry { position:relative; padding:0 0 28px; scroll-margin-top:16px; }
+.entry:last-child { padding-bottom:0; }
+.stop { position:absolute; z-index:2; left:-54px; top:22px; width:34px; height:34px; border-radius:50%; display:grid; place-items:center; background:#0C1422; border:3px solid var(--amber); color:var(--amber); font-size:13px; font-weight:800; }
+.entry.active .stop { background:var(--amber); color:#1A1208; }
+.job { padding:0; overflow:hidden; border-radius:14px; }
+.job-label { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:10px 24px; background:#18263A; border-bottom:1px solid var(--line); font-size:12px; letter-spacing:.1em; text-transform:uppercase; font-weight:800; color:var(--amber); }
+.jr .job-toggle { display:block; width:100%; text-align:left; background:transparent; border:0; padding:22px 24px 24px; }
+.meta { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-bottom:8px; }
+.company { color:#FFFFFF; font-size:clamp(26px,3vw,34px); line-height:1.1; letter-spacing:-.03em; font-weight:800; }
+.date { display:inline-block; border:1px solid #3C4E68; background:#0E1726; border-radius:6px; padding:5px 10px; font-size:13px; font-weight:650; color:#F3E6D2; }
+.location { color:var(--muted); font-size:14px; margin:4px 0 12px; }
+.job-summary { color:#D7E0EC; }
+.expand { display:inline-flex; align-items:center; gap:8px; margin-top:16px; color:var(--amber); font-size:14px; font-weight:750; }
+.job-body { padding:0 24px 24px; }
+.job-body[hidden] { display:none; }
+.jr .bullets { margin:0; padding:18px 0 0 0; border-top:1px solid var(--line); list-style:none; }
+.jr .bullets li { position:relative; display:block; list-style:none; margin:0 0 10px; padding:0 0 0 22px; color:var(--muted); text-indent:0; }
+.jr .bullets li::marker { content:""; }
+.jr .bullets li::before { content:""; position:absolute; left:4px; top:.62em; width:7px; height:7px; border-radius:50%; background:var(--amber); }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+.chip { display:inline-block; max-width:100%; border:1px solid #3A4C66; background:rgba(255,255,255,.03); border-radius:6px; padding:6px 10px; font-size:13px; line-height:1.4; color:#E7EDF6; }
+.two { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.skill { border-top:3px solid var(--amber); }
+.skill-head { display:flex; align-items:center; gap:10px; margin-bottom:4px; }
+.edu-main { border-top:4px solid var(--amber); }
+.contact-shell { background:linear-gradient(160deg,#101A2B,#162338 60%,#1A2433); }
+.contact { text-align:center; border:0; padding:80px 0 28px; }
+.contact .lead { margin:18px auto 0; }
+.contact .actions { justify-content:center; }
+.contact h2 { font-size:clamp(38px,5.5vw,68px); }
+.email { display:inline-block; margin-top:18px; color:#F3E6D2; text-underline-offset:4px; }
+footer { border-top:1px solid rgba(255,255,255,.12); padding:22px 0; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; color:#D5DDEA; font-size:13px; }
+.jr .motion-toggle { background:none; border:1px solid rgba(255,255,255,.28); border-radius:999px; padding:6px 12px; font-size:12px; color:#E7EDF6; }
+.hero-tools { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; padding-bottom:18px; }
+.intro { animation:enter .7s cubic-bezier(.2,.7,.2,1) both; }
+.intro.d1 { animation-delay:.08s; } .intro.d2 { animation-delay:.16s; }
+[data-reveal].pending { opacity:0; transform:translateY(22px); }
+[data-reveal].seen { animation:enter .6s cubic-bezier(.2,.7,.2,1) backwards; }
+[data-reveal].pending .bar { transform:scaleX(0); }
+[data-reveal].seen .bar { animation:grow 1s cubic-bezier(.2,.7,.2,1) .12s backwards; }
+@keyframes enter { from { opacity:0; transform:translateY(22px); } to { opacity:1; transform:translateY(0); } }
+@keyframes wordIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
+@keyframes grow { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+@media (hover:hover) {
+  .card:hover { transform:translateY(-4px); border-color:#C9842A; box-shadow:0 16px 36px rgba(0,0,0,.28); }
+  .chip:not(.honor-chip):hover { border-color:var(--amber); color:var(--amber); }
+}
+.jr.paused *, .jr.paused *:before, .jr.paused *:after { animation:none !important; transition:none !important; }
+.jr.paused .ship { display:none; }
+@media (max-width:850px) {
+  .hero { grid-template-columns:minmax(0,1fr); gap:32px; padding:44px 0 48px; }
+  .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .stat,.stat.side { grid-column:span 1; }
+  .stat.main,.honors { grid-column:span 2; }
+  .network { opacity:.28; }
+}
+@media (max-width:640px) {
+  .wrap { padding:0 18px; }
+  nav { padding:16px 0; gap:8px; }
+  .links { gap:0 14px; }
+  .jr .link { font-size:13px; }
+  .hero { padding:34px 0 28px; gap:26px; }
+  .jr h1 { font-size:clamp(44px,13vw,72px); }
+  .hero-panel { padding:18px; }
+  .strip { padding:12px 18px; justify-content:center; font-size:12px; }
+  .section { padding:46px 0; }
+  .card { padding:18px; }
+  .stats .stat { padding:16px 16px 16px 18px; }
+  .stats .value { font-size:60px; }
+  .stats .stat.main .value { font-size:clamp(40px,12vw,64px); }
+  .stats .stat:nth-child(2) { grid-column:span 2; }
+  .about,.two { grid-template-columns:minmax(0,1fr); }
+  .timeline { padding-left:46px; }
+  .timeline:before { left:12px; }
+  .stop { left:-46px; width:30px; height:30px; }
+  .jr .job-toggle { padding:18px; }
+  .job-label { padding:9px 18px; }
+  .job-body { padding:0 18px 18px; }
+  .contact { padding:56px 0 20px; }
+  .actions .btn { flex:1 1 auto; }
+}
+.hero-kpi { display:flex; align-items:center; gap:16px; padding:6px 0; }
+.hero-kpi.second { margin-top:14px; padding-top:18px; border-top:1px dashed #4A5D78; }
+.hero-kpi-num { flex:0 0 auto; min-width:48px; font-size:64px; line-height:1; letter-spacing:-.05em; font-weight:850; color:var(--amber); text-align:center; }
+.hero-kpi-title { color:#FFFFFF; font-size:18px; line-height:1.3; font-weight:750; }
+.jr .hero-kpi-sub { color:var(--amber); font-size:14px; line-height:1.4; font-weight:700; margin-top:4px; }
+.stats .stat.featured-tesla { grid-column:span 3; background:linear-gradient(135deg,#1C2A3D,#132033); border-color:#6F5835; }
+.stats .featured-tesla .value { font-size:76px; margin-bottom:14px; }
+.jr .stat-title { font-size:22px; line-height:1.3; margin-bottom:12px; }
+.tesla-highlights { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding:0 24px 24px; }
+.tesla-highlight { border:1px solid #4A4538; border-top:3px solid var(--amber); background:#101A29; border-radius:8px; padding:14px 16px; min-width:0; }
+.tesla-highlight .kpi-tag { display:block; text-transform:none; letter-spacing:.01em; font-size:14px; line-height:1.4; }
+.tesla-highlight p { color:var(--muted); font-size:14px; margin-top:8px; }
+@media (max-width:850px) {
+  .stats .stat.featured-tesla { grid-column:span 2; }
+  .stats .stat.honors { grid-column:span 1; }
+  .stats .stat:nth-child(5) { grid-column:span 2; }
+}
+@media (max-width:640px) {
+  .tesla-highlights { grid-template-columns:minmax(0,1fr); padding:0 18px 18px; }
+  .hero-kpi-num { font-size:52px; min-width:38px; }
+}
+.buy-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.buy-cell { min-width:0; background:#0E1726; border:1px solid #33465F; border-left:3px solid var(--amber); border-radius:7px; padding:11px 12px; }
+.buy-value { color:var(--amber); font-size:32px; line-height:1.1; font-weight:850; letter-spacing:-.04em; font-variant-numeric:tabular-nums; }
+.buy-label { color:#E7EDF6; font-size:13px; line-height:1.35; margin-top:4px; }
+.buying-panel { margin-bottom:16px; border-top:3px solid var(--amber); }
+.buying-copy { display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr); gap:12px 28px; align-items:start; }
+.commodity-title { margin-top:20px; color:#FFFFFF; font-size:13px; font-weight:750; letter-spacing:.08em; text-transform:uppercase; }
+.commodity-title + .chips { margin-top:10px; }
+.chip.commodity { background:rgba(245,165,36,.1); border-color:#6F5835; color:#FFE0AC; padding:7px 12px; font-size:14px; }
+.tesla-buying { margin:0 24px 14px; padding:16px; background:#152135; border:1px solid var(--line); border-radius:10px; }
+.tesla-buying .buy-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.tesla-buying .kpi-head { margin-bottom:12px; }
+@media (min-width:851px) {
+  .hero { grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:36px; }
+}
+@media (max-width:850px) {
+  .buying-copy { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:640px) {
+  .tesla-buying { margin:0 18px 12px; padding:12px; }
+  .tesla-buying .buy-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .buy-cell { padding:10px; }
+  .buy-value { font-size:28px; }
+}
+@media (hover:hover) {
+  .chip.commodity:hover { color:#FFE0AC; background:rgba(245,165,36,.18); border-color:var(--amber); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .jr *, .jr *:before, .jr *:after { animation:none !important; transition:none !important; }
+  [data-reveal].pending { opacity:1; transform:none; }
+  [data-reveal].pending .bar { transform:none; }
+  .jr .card:hover,.jr .btn:hover { transform:none; }
+  .ship { display:none; }
+}
+
+/* Keep the line-downs label readable: prevent the large number's negative letter spacing from carrying into its smaller label. */
+.jr .value span:not(.sr) { letter-spacing:-.015em; }
+.jr .buy-value { white-space:nowrap; overflow-wrap:normal; }
+.jr { overflow-wrap:break-word; }
+@media (max-width:640px) {
+  .tesla-buying { margin:0 12px 12px; padding:10px; }
+  .tesla-buying .buy-cell { padding:10px 7px; }
+  .tesla-buying .buy-value { font-size:25px; }
+}
+@media (max-width:340px) {
+  .tesla-buying .buy-grid { grid-template-columns:minmax(0,1fr); }
+}
+</style>
+
+</head>
+<body>
+<div class="jr"><header class="hero-shell" id="top"><svg class="network" viewBox="0 0 860 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><path d="M40 250 C 140 210, 180 120, 300 140" class="lane"></path><path d="M300 140 C 410 158, 470 70, 590 96" class="lane"></path><path d="M300 140 C 390 190, 430 250, 560 230" class="lane"></path><path d="M590 96 C 680 112, 720 180, 820 150" class="lane"></path><path d="M560 230 C 660 214, 730 180, 820 150" class="lane"></path><path d="M120 70 C 190 90, 230 120, 300 140" class="lane"></path><g><circle cx="40" cy="250" r="9" class="node-ring"></circle><circle cx="40" cy="250" r="3.4" class="node"></circle></g><g><circle cx="120" cy="70" r="9" class="node-ring"></circle><circle cx="120" cy="70" r="3.4" class="node"></circle></g><g><circle cx="300" cy="140" r="9" class="node-ring"></circle><circle cx="300" cy="140" r="3.4" class="node"></circle></g><g><circle cx="590" cy="96" r="9" class="node-ring"></circle><circle cx="590" cy="96" r="3.4" class="node"></circle></g><g><circle cx="560" cy="230" r="9" class="node-ring"></circle><circle cx="560" cy="230" r="3.4" class="node"></circle></g><g><circle cx="820" cy="150" r="9" class="node-ring"></circle><circle cx="820" cy="150" r="3.4" class="node"></circle></g><circle r="3.6" class="ship"><animateMotion dur="7s" repeatCount="indefinite" path="M40 250 C 140 210, 180 120, 300 140" begin="0s"></animateMotion></circle><circle r="3.6" class="ship"><animateMotion dur="8.4s" repeatCount="indefinite" path="M300 140 C 410 158, 470 70, 590 96" begin="0.8s"></animateMotion></circle><circle r="3.6" class="ship"><animateMotion dur="9.8s" repeatCount="indefinite" path="M300 140 C 390 190, 430 250, 560 230" begin="1.6s"></animateMotion></circle><circle r="3.6" class="ship"><animateMotion dur="11.2s" repeatCount="indefinite" path="M590 96 C 680 112, 720 180, 820 150" begin="2.4000000000000004s"></animateMotion></circle><circle r="3.6" class="ship"><animateMotion dur="12.6s" repeatCount="indefinite" path="M560 230 C 660 214, 730 180, 820 150" begin="3.2s"></animateMotion></circle></svg><div class="wrap"><nav aria-label="Portfolio navigation"><button type="button" class="brand" data-go="top"><span class="monogram">JR</span>Jonathan Ragusa</button><div class="links"><button type="button" class="link" data-go="accomplishments">Impact</button><button type="button" class="link" data-go="about">About</button><button type="button" class="link" data-go="career">Career</button><button type="button" class="link" data-go="skills">Skills</button><button type="button" class="link" data-go="education">Education</button><button type="button" class="link" data-go="contact">Contact</button></div></nav><div class="hero"><div><div class="eyebrow intro"><span class="dot"></span>Austin, TX area · Currently at Tesla</div><h1 class="intro"><span>Jonathan</span><span class="name-accent">Ragusa</span></h1><div class="intro d1"><p class="role">Supply Chain &amp; Procurement Professional</p><div class="rotator"><span>Focused on</span><span class="rotating">material planning</span></div><p class="lead">I help keep manufacturing and sustainment programs supplied, drawing on experience in material planning, NPI procurement, and international logistics.</p><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/jonathan-ragus" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="btn secondary" href="mailto:jragusa33@gmail.com">Email me <span aria-hidden="true">→</span></a></div></div></div><aside class="hero-panel intro d2" aria-label="Career highlight and path"><div class="label-top"><span class="label-code">Buying overview</span><span class="small">Tesla · Mar–Dec 2026</span></div><div class="buy-grid"><div class="buy-cell"><div class="buy-value">$5.6M+</div><div class="buy-label">Spend</div></div><div class="buy-cell"><div class="buy-value">426</div><div class="buy-label">POs placed</div></div><div class="buy-cell"><div class="buy-value">1,555</div><div class="buy-label">PO lines</div></div><div class="buy-cell"><div class="buy-value">6</div><div class="buy-label">Full programs supported end to end</div><div style="color:#C5CEDB;font-size:12px;line-height:1.35;margin-top:4px">+4 partial demo builds, +2 cross-functional</div></div><div class="buy-cell"><div class="buy-value">7</div><div class="buy-label">Commodities bought</div></div><div class="buy-cell"><div class="buy-value">0</div><div class="buy-label">Line-downs on NPI builds</div></div></div><div class="path"><div class="eyebrow" style="margin-bottom:6px">Career route</div><button type="button" class="path-item" data-open-role="dsv"><span class="path-name"><span class="dot"></span>1. DSV</span><span class="small">International logistics →</span></button><button type="button" class="path-item" data-open-role="lockheed"><span class="path-name"><span class="dot"></span>2. Lockheed Martin</span><span class="small">Material planning →</span></button><button type="button" class="path-item" data-open-role="tesla"><span class="path-name"><span class="dot"></span>3. Tesla</span><span class="small">Procurement →</span></button></div></aside></div><div class="hero-tools"><button type="button" class="link" data-go="career">Explore my career ↓</button><button type="button" class="motion-toggle" aria-pressed="false" id="motion-toggle">Pause animations</button></div></div></header><div class="marquee"><div class="wrap strip"><span><i class="mark"></i>Material Planning</span><span><i class="mark"></i>Supply Chain Planning</span><span><i class="mark"></i>Procurement</span><span><i class="mark"></i>International Logistics</span></div></div><main><div class="wrap"><section class="section" id="accomplishments"><div class="heading" data-reveal><div class="eyebrow"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><path d="M4 19V9M10 19V5M16 19v-7M21 19H3"></path></svg></span>01 / Impact</div><h2>Results that speak for themselves</h2></div><div class="card buying-panel" data-reveal><div class="kpi-head"><span class="kpi-tag">Tesla · Buying scope</span><span class="small">Mar–Dec 2026</span></div><div class="buying-copy"><h3>Quick learner across 7 commodities</h3><p class="muted">I came to Tesla with no prior buying experience and ramped up as a self-taught buyer across 7 commodities in under a year. From March through December 2026, I placed 426 purchase orders, covering 1,555 PO lines and $5.6M+ in spend, with zero line-downs. I supported 6 full programs end to end and 4 partial demo builds, and provided cross-functional support on 2 more programs.</p></div><div class="commodity-title">Commodities bought</div><div class="chips"><span class="chip commodity">Wire harnesses</span><span class="chip commodity">Thermal</span><span class="chip commodity">Sheet metal</span><span class="chip commodity">Mechanical</span><span class="chip commodity">Plastics</span><span class="chip commodity">Busbars</span><span class="chip commodity">Transformers</span></div></div><div class="stats"><article class="card stat featured-tesla" data-reveal><div class="kpi-head"><span class="kpi-tag">Tesla · Featured</span><span class="small">Supply continuity</span></div><div class="value">0 <span style="font-size:0.45em;font-weight:700">line-downs</span></div><h3 class="stat-title">Zero line-downs, even when taking over programs mid-build</h3><p class="body">Stepped in and took over programs mid-build without a single line-down, and kept a zero line-down record across all of my NPI builds.</p></article><article class="card stat featured-tesla" data-reveal><div class="kpi-head"><span class="kpi-tag">Tesla · Featured</span><span class="small">Design changes</span></div><div class="value"><span class="count" data-counter="3"><span class="sr">3</span><span aria-hidden="true">3</span></span></div><h3 class="stat-title">3 design variant changes | supply secured to ramp each phase</h3><p class="body">Supported three variant changes caused by the design not locking, while keeping the supply chain supporting the build with enough material to ramp at each variant phase.</p></article><article class="card stat" data-reveal><div class="kpi-head"><span class="kpi-tag">KPI · Lockheed Martin</span></div><div class="value"><span class="count" data-counter="7"><span class="sr">7</span><span aria-hidden="true">7</span></span></div><p class="unit">systems as lead coordinator</p><p class="body">Became the lead coordinator for seven systems on the F-35 Mission Systems program.</p></article><article class="card stat" data-reveal><div class="kpi-head"><span class="kpi-tag">KPI · Lockheed Martin</span></div><div class="value"><span class="count" data-counter="3"><span class="sr">3</span><span aria-hidden="true">3</span></span></div><p class="unit">internal promotions</p><p class="body">Earned three internal promotions during my time as an Items Analyst.</p></article><article class="card stat honors" data-reveal><div class="kpi-head"><span class="kpi-tag">Education · Texas Tech University</span></div><h3 class="honor-word">Magna Cum Laude</h3><p class="body">B.S. Supply Chain Management, May 2022.</p></article></div><div class="card recovery" data-reveal><div class="recovery-value">Under 6 months</div><p class="recovery-copy muted"><strong style="color:#FFFFFF">Inventory recovery at Lockheed Martin.</strong> Recovered a negative-inventory &quot;Top Degrader&quot; system and restored its operational readiness.</p></div></section><section class="section" id="about"><div class="heading" data-reveal><div class="eyebrow"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="8.5"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.5"></ellipse><path d="M3.8 9h16.4M3.8 15h16.4"></path></svg></span>02 / Profile</div><h2>About me</h2></div><div class="about"><div class="about-copy" data-reveal><p>I'm a supply chain professional with more than five years of experience across logistics, aerospace sustainment, and new product introduction.</p><p>My career started at DSV in international logistics, where I coordinated and tracked shipments for customers. At Lockheed Martin, I moved into material planning and inventory management, and today I'm an NPI Buyer at Tesla Gigafactory Texas.</p><p>I'm a quick learner who works well independently. At Tesla, I came in with no prior buying experience and ramped across 7 commodities in under a year. I use my understanding of the systems and suppliers I work with to spot risks early, improve processes, and keep engineering, procurement, and program teams aligned.</p><p>My goal is to innovate where I can, keep improving where I can't, and deliver work that people can rely on.</p></div><div class="card facts" data-reveal><div class="fact"><div class="small">Currently</div><div>NPI Buyer at Tesla</div></div><div class="fact"><div class="small">Focus</div><div>Material planning, supply chain planning, procurement, and logistics</div></div><div class="fact"><div class="small">Based in</div><div>Austin, Texas area</div></div><div class="fact"><div class="small">Experience</div><div>5+ years in supply chain</div></div></div></div></section><section class="section" id="career"><div class="section-top"><div class="heading"><div class="eyebrow"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="6" cy="17" r="2.2"></circle><circle cx="18" cy="7" r="2.2"></circle><path d="M8 16c4.5 0 3-8 8-8"></path></svg></span>03 / Experience</div><h2>Career timeline</h2></div><div class="controls"><button type="button" class="filter" id="order-toggle">Order: oldest first</button><button type="button" class="filter" id="expand-all">Expand all</button></div></div><p class="route-legend"><span><span class="dot"></span>Shipment route</span><span>DSV → Lockheed Martin → Tesla</span></p><ol class="timeline" id="timeline"><li class="entry active" id="role-dsv"><span class="stop" aria-hidden="true">1</span><article class="card job" data-reveal><div class="job-label"><span>Stop 1 · International logistics</span><span>Apr 2021 – Apr 2022</span></div><button type="button" class="job-toggle" aria-expanded="true" aria-controls="details-dsv" data-toggle-role="dsv"><div class="meta"><span class="company">DSV</span><span class="date">Dallas, TX</span></div><h3>Freight Forwarder</h3><p class="job-summary">Started my supply chain career in international logistics and air imports, coordinating shipments for semiconductor customers.</p><div class="expand"><span aria-hidden="true">−</span>Show less</div></button><div id="details-dsv" class="job-body"><ul class="bullets"><li>Tracked large volumes of import and export shipments through the logistics system to make sure none were lost.</li><li>Maintained bills of lading (BOLs) and shipment documentation, and worked on shipment billing.</li><li>Worked with the customs brokerage team to clear shipments and provide the documentation required for customs clearance.</li><li>Executed SAP-integrated transactions while ensuring the accuracy of bills of lading and master data.</li><li>Coordinated with third-party carriers to maintain schedule adherence and contract compliance.</li><li>Supported cross-functional process improvements that increased efficiency and visibility.</li></ul><div class="chips"><span class="chip">Air imports</span><span class="chip">Shipment tracking</span><span class="chip">Customs clearance</span><span class="chip">Carrier coordination</span></div></div></article></li><li class="entry" id="role-lockheed"><span class="stop" aria-hidden="true">2</span><article class="card job" data-reveal><div class="job-label"><span>Stop 2 · Material planning</span><span>Apr 2022 – Feb 2026</span></div><button type="button" class="job-toggle" aria-expanded="false" aria-controls="details-lockheed" data-toggle-role="lockheed"><div class="meta"><span class="company">Lockheed Martin</span><span class="date">Fort Worth, TX</span></div><h3>Items Analyst</h3><p class="job-summary">Worked independently as a material planner for sustainment operations on the F-35 Mission Systems program, supporting cockpit technology, and became the lead coordinator for seven systems.</p><div class="expand"><span aria-hidden="true">+</span>Show responsibilities and results</div></button><div id="details-lockheed" class="job-body" hidden><ul class="bullets"><li>Resolved about 50 fleet supply demands per week.</li><li>Managed material planning, inventory, BOMs, ERP systems (SAP), and Line of Balance reporting; used knowledge of each system to identify risks and improve processes.</li><li>Earned three internal promotions.</li><li>Used SAP to move parts ahead of demand and release parts from repair as needed, while keeping stock healthy and tracking codes.</li><li>Flagged high volumes of failures to engineering for investigation, worked with buyers to process purchase requisitions (PRs), and reviewed BOMs in supplier meetings.</li><li>Served as the primary supplier contact for delivery, quality, and design for manufacturability (DFM) issues, working with Engineering, Procurement, Finance, Logistics, and Program Management.</li><li>Recovered a negative-inventory &quot;Top Degrader&quot; system in under six months, restoring operational readiness, and recovered other systems critical to keeping fleets operating.</li><li>Ran scenario and what-if analyses for leadership, built standard operating procedures, and used AI tools to speed up situation report generation.</li><li>Helped reduce customer wait time from 361 days to 32 days.</li></ul><div class="chips"><span class="chip">Material planning</span><span class="chip">Inventory management</span><span class="chip">SAP</span><span class="chip">Sustainment</span></div></div></article></li><li class="entry" id="role-tesla"><span class="stop" aria-hidden="true">3</span><article class="card job" data-reveal><div class="job-label"><span>Stop 3 · Procurement</span><span>Mar 2026 – Present</span></div><button type="button" class="job-toggle" aria-expanded="false" aria-controls="details-tesla" data-toggle-role="tesla"><div class="meta"><span class="company">Tesla</span><span class="date">Gigafactory Texas, Austin, TX</span></div><h3>NPI Buyer</h3><p class="job-summary">Plan and source components for new product introduction builds, including charging and industrial energy storage projects.</p><div class="expand"><span aria-hidden="true">+</span>Show responsibilities and results</div></button><div class="tesla-buying"><div class="kpi-head"><span class="kpi-tag">Buying overview</span><span class="small">Mar–Dec 2026</span></div><div class="buy-grid"><div class="buy-cell"><div class="buy-value">$5.6M+</div><div class="buy-label">Spend</div></div><div class="buy-cell"><div class="buy-value">426</div><div class="buy-label">POs placed</div></div><div class="buy-cell"><div class="buy-value">1,555</div><div class="buy-label">PO lines</div></div><div class="buy-cell"><div class="buy-value">6</div><div class="buy-label">Full programs supported end to end</div><div style="color:#C5CEDB;font-size:12px;line-height:1.35;margin-top:4px">+4 partial demo builds, +2 cross-functional</div></div><div class="buy-cell"><div class="buy-value">7</div><div class="buy-label">Commodities bought</div></div><div class="buy-cell"><div class="buy-value">0</div><div class="buy-label">Line-downs on NPI builds</div></div></div><div class="chips"><span class="chip commodity">Wire harnesses</span><span class="chip commodity">Thermal</span><span class="chip commodity">Sheet metal</span><span class="chip commodity">Mechanical</span><span class="chip commodity">Plastics</span><span class="chip commodity">Busbars</span><span class="chip commodity">Transformers</span></div></div><div class="tesla-highlights"><div class="tesla-highlight"><span class="kpi-tag">Zero line-downs | programs taken over mid-build</span><p>Took over programs mid-build and kept them running with zero line-downs.</p></div><div class="tesla-highlight"><span class="kpi-tag">3 design variant changes | supply secured to ramp each phase</span><p>Supported three variant changes caused by the design not locking, maintaining supply for the build and securing enough material to ramp at each variant phase.</p></div></div><div id="details-tesla" class="job-body" hidden><ul class="bullets"><li>Coordinate sample allocation with engineering and program managers, and partner with design, manufacturing, and reliability engineering teams and with suppliers on cost, quality, and delivery.</li><li>Track multi-level bills of materials (BOMs), new part creation, and engineering changes through release to keep build plans aligned with design revisions.</li><li>Monitor supply conditions and flag risks early to engineering and program leadership to keep supply ahead of demand.</li><li>Procured prototype assemblies across fasteners, sheet metal, thermal components, extruded metal, wire harnesses, busbars, and plastics, and worked on the Semi truck Megacharger.</li><li>Came in with no prior buying experience and, as a quick learner, became a self-taught NPI buyer across 7 commodities in under a year, with zero line-downs across all NPI builds.</li></ul><div class="chips"><span class="chip">NPI procurement</span><span class="chip">Charging</span><span class="chip">Energy storage</span><span class="chip">Supplier management</span></div></div></article></li></ol></section><section class="section" id="skills"><div class="heading" data-reveal><div class="eyebrow"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3.1"></circle><path d="M12 3.2v2.2M12 18.6v2.2M3.2 12h2.2M18.6 12h2.2M5.8 5.8l1.6 1.6M16.6 16.6l1.6 1.6M18.2 5.8l-1.6 1.6M7.4 16.6l-1.6 1.6"></path><circle cx="12" cy="12" r="6.2"></circle></svg></span>04 / Expertise</div><h2>Skills</h2></div><div class="controls" aria-label="Filter skills"><button type="button" class="filter" aria-pressed="true" data-skill-filter="all">All skills</button><button type="button" class="filter" aria-pressed="false" data-skill-filter="planning">Planning &amp; procurement</button><button type="button" class="filter" aria-pressed="false" data-skill-filter="systems">Systems &amp; analytics</button><button type="button" class="filter" aria-pressed="false" data-skill-filter="suppliers">Suppliers &amp; operations</button><button type="button" class="filter" aria-pressed="false" data-skill-filter="logistics">Logistics</button></div><div class="two"><div class="card skill" data-reveal data-skill-group="planning"><div class="skill-head"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="14" height="8" rx="1"></rect><path d="M3 15h18M3 18.5h18M6 15v3.5M12 15v3.5M18 15v3.5"></path></svg><h3>Planning &amp; procurement</h3></div><div class="chips"><span class="chip">Material planning</span><span class="chip">Supply chain planning</span><span class="chip">Inventory management</span><span class="chip">NPI procurement</span><span class="chip">Component sourcing</span><span class="chip">BOM management</span><span class="chip">Engineering change management</span><span class="chip">Material coverage &amp; run-out analysis</span><span class="chip">Line of Balance reporting</span><span class="chip">Scenario analysis</span><span class="chip">Cost tracking</span></div></div><div class="card skill" data-reveal data-skill-group="systems"><div class="skill-head"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="3.1"></circle><path d="M12 3.2v2.2M12 18.6v2.2M3.2 12h2.2M18.6 12h2.2M5.8 5.8l1.6 1.6M16.6 16.6l1.6 1.6M18.2 5.8l-1.6 1.6M7.4 16.6l-1.6 1.6"></path><circle cx="12" cy="12" r="6.2"></circle></svg><h3>Systems &amp; analytics</h3></div><div class="chips"><span class="chip">ERP systems (SAP)</span><span class="chip">CargoWise</span><span class="chip">Excel (Advanced)</span><span class="chip">Power Query</span><span class="chip">Tableau (Intermediate)</span><span class="chip">SQL (Beginner)</span><span class="chip">KPI tracking</span><span class="chip">Root cause analysis</span><span class="chip">SITREP / BLUF reporting</span></div></div><div class="card skill" data-reveal data-skill-group="suppliers"><div class="skill-head"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="14" height="8" rx="1"></rect><path d="M3 15h18M3 18.5h18M6 15v3.5M12 15v3.5M18 15v3.5"></path></svg><h3>Suppliers &amp; operations</h3></div><div class="chips"><span class="chip">Supplier management</span><span class="chip">Purchase requisitions</span><span class="chip">Quality issue resolution</span><span class="chip">Design for manufacturability</span><span class="chip">Escalation management</span><span class="chip">Cross-functional collaboration</span><span class="chip">Continuous improvement</span><span class="chip">SOP creation</span><span class="chip">Sustainment</span></div></div><div class="card skill" data-reveal data-skill-group="logistics"><div class="skill-head"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="6" width="18" height="12" rx="1"></rect><path d="M7 6v12M11 6v12M15 6v12M19 6v12"></path></svg><h3>Logistics</h3></div><div class="chips"><span class="chip">International logistics</span><span class="chip">Air imports</span><span class="chip">Import &amp; export shipment tracking</span><span class="chip">Bills of lading</span><span class="chip">Customs clearance</span><span class="chip">Carrier coordination</span><span class="chip">Freight billing</span></div></div></div></section><section class="section" id="education"><div class="heading" data-reveal><div class="eyebrow"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="5" y="4" width="14" height="8" rx="1"></rect><path d="M3 15h18M3 18.5h18M6 15v3.5M12 15v3.5M18 15v3.5"></path></svg></span>05 / Foundation</div><h2>Education &amp; certifications</h2></div><div class="two"><div class="card edu-main" data-reveal><div class="small">May 2022</div><h3 style="font-size:28px;margin:10px 0 14px">B.S. Supply Chain Management</h3><p style="font-weight:700;color:#FFFFFF">Texas Tech University</p><p class="muted">Rawls College of Business</p><div class="chips"><span class="chip honor-chip" style="background:#F5A524;color:#1A1208;border-color:#F5A524;font-weight:750">Magna Cum Laude</span></div></div><div class="card" data-reveal><h3 style="margin-bottom:8px">Certifications &amp; training</h3><div class="fact"><div>Google Data Analytics Certification</div><div class="small" style="font-weight:400">Coursera</div></div><div class="fact"><div>ERP Training</div><div class="small" style="font-weight:400">SAP (Advanced), CargoWise (Expert)</div></div><div class="fact"><div>Forecasting &amp; Inventory Planning</div></div></div></div></section></div><div class="contact-shell"><div class="wrap"><section class="section contact" id="contact"><div data-reveal><div class="eyebrow" style="justify-content:center;margin-bottom:12px"><span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="6" width="18" height="12" rx="1"></rect><path d="M7 6v12M11 6v12M15 6v12M19 6v12"></path></svg></span>06 / Contact</div><h2>Let's connect.</h2><p class="lead">I'd be glad to connect and talk about supply chain planning, procurement, and logistics.</p><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/jonathan-ragus" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a><a class="btn secondary" href="mailto:jragusa33@gmail.com">Email me <span aria-hidden="true">→</span></a></div><a class="email" href="mailto:jragusa33@gmail.com">jragusa33@gmail.com</a></div></section><footer><span>Jonathan Ragusa</span><span>Austin, TX area</span><button type="button" class="link" data-go="top">Back to top ↑</button></footer></div></div></main></div>
+<script>
+(function () {
+  "use strict";
+  const root = document.querySelector(".jr");
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+  const motionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+  const reduced = () => motionQuery.matches;
+  let paused = false;
+  const phrases = ["material planning", "NPI procurement", "supply chain planning", "international logistics"];
+  let phrase = 0;
+  let rotatorTimer = null;
+
+  function go(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: reduced() || paused ? "auto" : "smooth", block: "start" });
+  }
+
+  // Scroll reveals
+  const revealed = $$("[data-reveal]");
+  let revealObserver = null;
+  function showAll() {
+    $$("[data-reveal].pending").forEach(n => {
+      n.classList.remove("pending");
+      n.classList.add("seen");
+    });
+  }
+  if (!reduced() && "IntersectionObserver" in window) {
+    revealObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove("pending");
+          entry.target.classList.add("seen");
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: "0px 0px -20px 0px" });
+    revealed.forEach(n => {
+      n.classList.add("pending");
+      revealObserver.observe(n);
+    });
+  }
+  function replay(nodes) {
+    nodes.forEach(n => {
+      if (paused || reduced() || !revealObserver) {
+        n.classList.remove("pending");
+        return;
+      }
+      n.classList.remove("seen");
+      n.classList.add("pending");
+      revealObserver.unobserve(n);
+      revealObserver.observe(n);
+    });
+  }
+
+  // Animated counters
+  const counters = $$("[data-counter]").map(el => {
+    const node = $('[aria-hidden="true"]', el);
+    return { el, node, to: Number(el.dataset.counter), frame: 0 };
+  });
+  function finishCounters() {
+    counters.forEach(c => {
+      if (c.frame) cancelAnimationFrame(c.frame);
+      c.frame = 0;
+      c.node.textContent = String(c.to);
+    });
+  }
+  if (!reduced() && "IntersectionObserver" in window) {
+    const counterObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        counterObserver.unobserve(entry.target);
+        const c = counters.find(item => item.el === entry.target);
+        if (!c || paused || reduced() || c.to === 0) return;
+        const start = performance.now();
+        const tick = now => {
+          const p = paused || reduced() ? 1 : Math.min(1, (now - start) / 1200);
+          const eased = 1 - Math.pow(1 - p, 3);
+          c.node.textContent = String(Math.round(c.to * eased));
+          c.frame = p < 1 ? requestAnimationFrame(tick) : 0;
+        };
+        c.node.textContent = "0";
+        c.frame = requestAnimationFrame(tick);
+      });
+    }, { threshold: 0.35 });
+    counters.forEach(c => counterObserver.observe(c.el));
+  }
+
+  // Rotating headline phrase and motion controls
+  const network = $(".network");
+  const motionButton = $("#motion-toggle");
+  function syncMotion() {
+    clearInterval(rotatorTimer);
+    rotatorTimer = null;
+    const stopped = paused || reduced();
+    root.classList.toggle("paused", stopped);
+    motionButton.setAttribute("aria-pressed", String(paused));
+    motionButton.textContent = paused ? "Resume animations" : "Pause animations";
+    if (network.pauseAnimations) {
+      if (stopped) network.pauseAnimations();
+      else network.unpauseAnimations();
+    }
+    if (stopped) {
+      showAll();
+      finishCounters();
+    } else {
+      rotatorTimer = setInterval(() => {
+        phrase = (phrase + 1) % phrases.length;
+        const old = $(".rotating");
+        const next = document.createElement("span");
+        next.className = "rotating";
+        next.textContent = phrases[phrase];
+        old.replaceWith(next);
+      }, 2600);
+    }
+  }
+  motionButton.addEventListener("click", () => {
+    paused = !paused;
+    syncMotion();
+  });
+  if (motionQuery.addEventListener) motionQuery.addEventListener("change", syncMotion);
+  else if (motionQuery.addListener) motionQuery.addListener(syncMotion);
+
+  // Timeline
+  const timeline = $("#timeline");
+  const entries = $$(".entry", timeline);
+  const orderButton = $("#order-toggle");
+  const expandAll = $("#expand-all");
+  let newestFirst = false;
+
+  function setEntry(id, open) {
+    const entry = document.getElementById("role-" + id);
+    const button = $(".job-toggle", entry);
+    entry.classList.toggle("active", open);
+    button.setAttribute("aria-expanded", String(open));
+    document.getElementById("details-" + id).hidden = !open;
+    const expand = $(".expand", entry);
+    expand.innerHTML = open
+      ? '<span aria-hidden="true">−</span>Show less'
+      : '<span aria-hidden="true">+</span>Show responsibilities and results';
+  }
+  const isOpen = entry => $(".job-toggle", entry).getAttribute("aria-expanded") === "true";
+  function syncExpandAll() {
+    expandAll.textContent = entries.every(isOpen) ? "Collapse all" : "Expand all";
+  }
+  entries.forEach(entry => {
+    const id = entry.id.replace("role-", "");
+    $(".job-toggle", entry).addEventListener("click", () => {
+      setEntry(id, !isOpen(entry));
+      syncExpandAll();
+    });
+  });
+  expandAll.addEventListener("click", () => {
+    const next = !entries.every(isOpen);
+    entries.forEach(entry => setEntry(entry.id.replace("role-", ""), next));
+    syncExpandAll();
+  });
+  orderButton.addEventListener("click", () => {
+    newestFirst = !newestFirst;
+    $$(".entry", timeline).reverse().forEach(entry => timeline.appendChild(entry));
+    orderButton.textContent = newestFirst ? "Order: newest first" : "Order: oldest first";
+    replay($$("[data-reveal]", timeline));
+  });
+
+  $$("[data-go]").forEach(button => button.addEventListener("click", () => go(button.dataset.go)));
+  $$("[data-open-role]").forEach(button => button.addEventListener("click", () => {
+    const id = button.dataset.openRole;
+    setEntry(id, true);
+    syncExpandAll();
+    go("role-" + id);
+  }));
+
+  // Skill filters
+  const filters = $$("[data-skill-filter]");
+  filters.forEach(button => button.addEventListener("click", () => {
+    const filter = button.dataset.skillFilter;
+    filters.forEach(b => b.setAttribute("aria-pressed", String(b === button)));
+    const visible = [];
+    $$("[data-skill-group]").forEach(card => {
+      card.hidden = !(filter === "all" || card.dataset.skillGroup === filter);
+      if (!card.hidden) visible.push(card);
+      else revealObserver && revealObserver.unobserve(card);
+    });
+    replay(visible);
+  }));
+
+  syncMotion();
+})();
+</script>
+</body>
+</html>
